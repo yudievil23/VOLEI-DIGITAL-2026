@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;700&display=swap');
+
+body { 
+    background-color: #121212; 
+    color: #e2e8f0; 
+    font-family: 'Inter', sans-serif; 
+    overflow-x: hidden; 
+}
+
+.font-tech { font-family: 'Orbitron', sans-serif; }
+
+.orange-glow { 
+    box-shadow: 0 0 15px rgba(255, 102, 0, 0.3); 
+    border: 1px solid #ff6600; 
+}
+
+.winner-card { 
+    order: -1; 
+    border: 2px solid #ff6600; 
+    background: linear-gradient(145deg, #1a1a1a, #2a1500); 
+    box-shadow: 0 0 25px rgba(255, 102, 0, 0.5); 
+}
+
+.court-line { 
+    background-image: radial-gradient(#ff6600 1px, transparent 1px); 
+    background-size: 20px 20px; 
+    opacity: 0.1; 
+}
+
+.quadra-badge { 
+    font-size: 0.7rem; 
+    padding: 2px 8px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    margin-top: 5px; 
+    display: inline-block; 
+}
+
+.bg-quadra-a { background-color: #ff6600; color: #000; }
+.bg-quadra-b { background-color: #0088ff; color: #fff; }
+
+/* Estilos do Módulo Telão */
+#telaoModal { 
+    display: none; 
+    position: fixed; 
+    inset: 0; 
+    background: #000; 
+    z-index: 50; 
+    flex-direction: column; 
+}
+
+.placar-gigante { 
+    font-size: 14rem; 
+    line-height: 1; 
+    font-family: 'Orbitron', sans-serif; 
+    color: #fff; 
+    text-shadow: 0 0 30px rgba(255, 102, 0, 0.5); 
+}
+
+.player-card-telao { 
+    transition: all 0.2s ease; 
+    border: 2px solid transparent; 
+    background: #1a1a1a; 
+}
+
+.player-card-telao:hover { 
+    border-color: #ff6600; 
+    background: #222; 
+}
+
+.img-telao { 
+    width: 80px; 
+    height: 100px; 
+    object-fit: cover; 
+    border-radius: 6px; 
+}
+
+.scroll-custom::-webkit-scrollbar { width: 6px; }
+.scroll-custom::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
